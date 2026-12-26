@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-      const recipient = "your-email@example.com";
+      const recipient = "mesariyajeet3128@gmail.com";
 
       const subject = encodeURIComponent(
         `Portfolio Contact from ${name}`
